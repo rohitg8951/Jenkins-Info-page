@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jenkins and Maven Overview</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f9;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            margin: 20px;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #2c3e50;
+        }
+        ul {
+            line-height: 1.7;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Jenkins and Maven</h1>
+    <p>Tools used in Continuous Integration and Build Automation</p>
+</header>
+
+<section>
+    <h2>What is Jenkins?</h2>
+    <p>
+        Jenkins is an open-source automation server used for Continuous Integration (CI) and Continuous Delivery (CD).
+        It helps developers automatically build, test, and deploy applications.
+    </p>
+
+    <h3>Key Features of Jenkins</h3>
+    <ul>
+        <li>Automates software builds and testing</li>
+        <li>Supports many plugins</li>
+        <li>Integrates with Git, Maven, Docker, and many tools</li>
+        <li>Web-based user interface</li>
+        <li>Helps implement CI/CD pipelines</li>
+    </ul>
+</section>
+
+<section>
+    <h2>What is Maven?</h2>
+    <p>
+        Apache Maven is a build automation and project management tool mainly used for Java projects.
+        It manages project dependencies, builds, and documentation.
+    </p>
+
+    <h3>Key Features of Maven</h3>
+    <ul>
+        <li>Project dependency management</li>
+        <li>Standard project structure</li>
+        <li>Automated build lifecycle</li>
+        <li>Uses XML configuration (pom.xml)</li>
+        <li>Integrates easily with Jenkins</li>
+    </ul>
+</section>
+
+<section>
+    <h2>How Jenkins and Maven Work Together</h2>
+    <p>
+        Jenkins can trigger Maven builds automatically when code is pushed to a repository like Git.
+        Maven compiles the code, runs tests, and packages the application, while Jenkins manages
+        the entire automation pipeline.
+    </p>
+
+    <h3>Typical Workflow</h3>
+    <ol>
+        <li>Developer pushes code to Git repository</li>
+        <li>Jenkins detects the change</li>
+        <li>Jenkins triggers Maven build</li>
+        <li>Maven compiles code and runs tests</li>
+        <li>Jenkins deploys the application if the build is successful</li>
+    </ol>
+</section>
+
+<footer>
+    <p>CI/CD Tools Overview - Jenkins & Maven</p>
+</footer>
+
+</body>
+</html>
